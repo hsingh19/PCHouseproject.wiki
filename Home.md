@@ -12,7 +12,7 @@ The company also sells magazine subscriptions at a discount and advertises subsc
 
 Type  - Private <br/>
 Industry - Merchandising<br/>
-Founded	1953; 64 years ago<br/>
+Founded - 64 years ago (1953) <br/>
 Headquarters - Port Washington, New York, United States<br/>
 Key people - Robin B. Smith (chairman), Andrew Goldberg (president and CEO)<br/>
 Revenue	- $840.6 million (2013)<br/>
